@@ -1,2 +1,5 @@
-# why-reading-errors-is-a-skill
-Learning to read error messages properly
+Errors aren’t insults.
+They’re instructions.
+
+Learning to read them calmly
+is a real technical skill.
